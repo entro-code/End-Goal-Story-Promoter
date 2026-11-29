@@ -50,6 +50,26 @@
     "youtube": "https://www.youtube.com/watch?v=2a1FezBfVtE",
     "spotify": "https://open.spotify.com/episode/41pl2Yy6gcABkWKiCYYHMk"
    }
+  },
+  {
+   "at": "2026-11-29T13:00:00Z",
+   "platform": "spotify",
+   "title": "3 Steps to Start Writing Books From a Youtuber + Author",
+   "thumb": "https://i.ytimg.com/vi/jTafSMil42w/hqdefault.jpg",
+   "links": {
+    "youtube": "https://www.youtube.com/watch?v=jTafSMil42w",
+    "spotify": "https://open.spotify.com/episode/1iXnoDdOqCDcT4JvnERtUI"
+   }
+  },
+  {
+   "at": "2026-11-29T17:00:00Z",
+   "platform": "spotify",
+   "title": "10 Life Lessons That Completely Changed My Life",
+   "thumb": "https://i.ytimg.com/vi/9jRLWT_9R0M/hqdefault.jpg",
+   "links": {
+    "youtube": "https://www.youtube.com/watch?v=9jRLWT_9R0M",
+    "spotify": "https://open.spotify.com/episode/6axadLFwlh6iNYjgxlolTO"
+   }
   }
  ],
  "freebies": [
