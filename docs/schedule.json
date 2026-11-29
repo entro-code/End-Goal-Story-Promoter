@@ -2,25 +2,15 @@
  "hub_url": "https://entroarish.com/",
  "hub_label": "entroarish.com",
  "latest": {
-  "title": "3 Steps to Start Writing Books From a Youtuber + Author",
-  "thumb": "https://i.ytimg.com/vi/jTafSMil42w/hqdefault.jpg",
+  "title": "He Ran Out of Books to Read, So He Wrote 50 Himself",
+  "thumb": "https://i.ytimg.com/vi/BCZ2HnAvMw4/hqdefault.jpg",
   "links": {
-   "youtube": "https://www.youtube.com/watch?v=jTafSMil42w",
-   "spotify": "https://open.spotify.com/episode/1iXnoDdOqCDcT4JvnERtUI"
+   "youtube": "https://www.youtube.com/watch?v=BCZ2HnAvMw4",
+   "spotify": "https://open.spotify.com/episode/0RQxwyYKnmlYLCOwmbsK51"
   },
   "platform": "youtube"
  },
  "stories": [
-  {
-   "at": "2026-11-28T13:00:00Z",
-   "platform": "youtube",
-   "title": "3 Steps to Start Writing Books From a Youtuber + Author",
-   "thumb": "https://i.ytimg.com/vi/jTafSMil42w/hqdefault.jpg",
-   "links": {
-    "youtube": "https://www.youtube.com/watch?v=jTafSMil42w",
-    "spotify": "https://open.spotify.com/episode/1iXnoDdOqCDcT4JvnERtUI"
-   }
-  },
   {
    "at": "2026-11-28T17:00:00Z",
    "platform": "spotify",

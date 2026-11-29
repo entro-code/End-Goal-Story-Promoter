@@ -2,6 +2,16 @@
   "_comment": "Episode records. A platform is only promoted if its link is filled in. thumbnail is a local image path; when null, the YouTube thumbnail is fetched from youtube_id at post time.",
   "episodes": [
     {
+      "id": "he-ran-out-of-books-to-read-so-he-wrote-50-himse-2026-11-29",
+      "title": "He Ran Out of Books to Read, So He Wrote 50 Himself",
+      "date": "2026-11-29",
+      "youtube_url": "https://www.youtube.com/watch?v=BCZ2HnAvMw4",
+      "youtube_id": "BCZ2HnAvMw4",
+      "spotify_url": "https://open.spotify.com/episode/0RQxwyYKnmlYLCOwmbsK51",
+      "substack_url": null,
+      "thumbnail": null
+    },
+    {
       "id": "3-steps-to-start-writing-books-from-a-youtuber-a-2026-11-23",
       "title": "3 Steps to Start Writing Books From a Youtuber + Author",
       "date": "2026-11-23",
