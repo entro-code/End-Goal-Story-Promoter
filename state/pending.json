@@ -1,22 +1,3 @@
 {
-  "posts": [
-    {
-      "when": "2026-11-29T17:00",
-      "episode_id": "i-hired-a-coach-to-fix-my-voice-2026-05-11",
-      "platform": "youtube",
-      "title": "I Hired A Coach To Fix My Voice",
-      "link": "https://www.youtube.com/watch?v=qPuyNjQyzNQ",
-      "due_at_utc": "2026-11-29T22:00:00.000Z",
-      "image": "stories/20261129-1700-youtube-i-hired-a-coach-to-fix-my-voic.png"
-    },
-    {
-      "when": "2026-11-29T20:00",
-      "episode_id": "from-full-time-nurse-to-self-published-author-ph-2026-04-20",
-      "platform": "youtube",
-      "title": "From full time nurse to self published author | Phillip C Quaintrell",
-      "link": "https://www.youtube.com/watch?v=FguIa2SODVI",
-      "due_at_utc": "2026-11-30T01:00:00.000Z",
-      "image": "stories/20261129-2000-youtube-from-full-time-nurse-to-self-p.png"
-    }
-  ]
+  "posts": []
 }

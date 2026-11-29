@@ -60,6 +60,26 @@
     "youtube": "https://www.youtube.com/watch?v=9jRLWT_9R0M",
     "spotify": "https://open.spotify.com/episode/6axadLFwlh6iNYjgxlolTO"
    }
+  },
+  {
+   "at": "2026-11-29T22:00:00Z",
+   "platform": "youtube",
+   "title": "I Hired A Coach To Fix My Voice",
+   "thumb": "https://i.ytimg.com/vi/qPuyNjQyzNQ/hqdefault.jpg",
+   "links": {
+    "youtube": "https://www.youtube.com/watch?v=qPuyNjQyzNQ",
+    "spotify": "https://open.spotify.com/episode/1XTwrtXEHH7PKFSA8dqsz6"
+   }
+  },
+  {
+   "at": "2026-11-30T01:00:00Z",
+   "platform": "youtube",
+   "title": "From full time nurse to self published author | Phillip C Quaintrell",
+   "thumb": "https://i.ytimg.com/vi/FguIa2SODVI/hqdefault.jpg",
+   "links": {
+    "youtube": "https://www.youtube.com/watch?v=FguIa2SODVI",
+    "spotify": "https://open.spotify.com/episode/7nLrcorxWJVOPX1VdnUhjV"
+   }
   }
  ],
  "freebies": [

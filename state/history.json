@@ -1234,5 +1234,17 @@
     "episode_id": "10-life-lessons-that-completely-changed-my-life-2026-08-03",
     "platform": "spotify",
     "buffer_post_id": "6b0bd1671a50ad4050a09892"
+  },
+  {
+    "when": "2026-11-29T17:00",
+    "episode_id": "i-hired-a-coach-to-fix-my-voice-2026-05-11",
+    "platform": "youtube",
+    "buffer_post_id": "6b0c8a787409e3e862ac5820"
+  },
+  {
+    "when": "2026-11-29T20:00",
+    "episode_id": "from-full-time-nurse-to-self-published-author-ph-2026-04-20",
+    "platform": "youtube",
+    "buffer_post_id": "6b0c8a7929c771e720d4f88a"
   }
 ]
