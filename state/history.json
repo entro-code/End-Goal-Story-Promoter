@@ -1288,5 +1288,17 @@
     "episode_id": "the-glamour-of-content-creation-the-trap-of-comp-2025-09-22",
     "platform": "youtube",
     "buffer_post_id": "6b13bf05440ea31429700e22"
+  },
+  {
+    "when": "2026-12-05T17:00",
+    "episode_id": "who-s-at-your-doorbell-2026-06-06",
+    "platform": "substack",
+    "buffer_post_id": "6b1472d71c202fc1dc1eac7e"
+  },
+  {
+    "when": "2026-12-05T20:00",
+    "episode_id": "breaking-down-the-5-types-of-wealth-in-excruciat-2025-07-21",
+    "platform": "spotify",
+    "buffer_post_id": "6b1472d7b4760ec00e12562a"
   }
 ]
