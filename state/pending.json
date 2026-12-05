@@ -1,13 +1,3 @@
 {
-  "posts": [
-    {
-      "when": "2026-12-05T12:00",
-      "episode_id": "the-glamour-of-content-creation-the-trap-of-comp-2025-09-22",
-      "platform": "youtube",
-      "title": "The Glamour of Content Creation & The Trap of Comparison",
-      "link": "https://www.youtube.com/watch?v=Fv5vvEieYvc",
-      "due_at_utc": "2026-12-05T17:00:00.000Z",
-      "image": "stories/20261205-1200-youtube-the-glamour-of-content-creatio.png"
-    }
-  ]
+  "posts": []
 }
