@@ -1,13 +1,3 @@
 {
-  "posts": [
-    {
-      "when": "2026-12-07T08:00",
-      "episode_id": "my-friends-wrote-a-book-together-how-co-writing-2026-12-05",
-      "platform": "youtube",
-      "title": "My Friends Wrote a Book Together (How Co-Writing Actually Works)",
-      "link": "https://www.youtube.com/watch?v=RecbYeKwFL0",
-      "due_at_utc": "2026-12-07T13:00:00.000Z",
-      "image": "stories/20261207-0800-youtube-my-friends-wrote-a-book-togeth.png"
-    }
-  ]
+  "posts": []
 }
