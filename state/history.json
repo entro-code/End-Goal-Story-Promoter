@@ -1324,5 +1324,11 @@
     "episode_id": "my-friends-wrote-a-book-together-how-co-writing-2026-12-05",
     "platform": "youtube",
     "buffer_post_id": "6b1666fa171fd13e2f7a7c66"
+  },
+  {
+    "when": "2026-12-08T20:00",
+    "episode_id": "living-in-fear-is-no-way-to-live-2026-04-03",
+    "platform": "substack",
+    "buffer_post_id": "6b1848441304fea60ba39d5e"
   }
 ]
