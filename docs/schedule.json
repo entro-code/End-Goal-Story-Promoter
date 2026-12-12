@@ -12,16 +12,6 @@
  },
  "stories": [
   {
-   "at": "2026-12-10T22:00:00Z",
-   "platform": "spotify",
-   "title": "100 people give advice to a man in his late 20s",
-   "thumb": "https://i.ytimg.com/vi/tUEu8P-ziNQ/hqdefault.jpg",
-   "links": {
-    "youtube": "https://www.youtube.com/watch?v=tUEu8P-ziNQ",
-    "spotify": "https://open.spotify.com/episode/5qXCJRTOJ4yulhZnQpKkEb"
-   }
-  },
-  {
    "at": "2026-12-11T01:00:00Z",
    "platform": "spotify",
    "title": "Tim's new book launches today!",
