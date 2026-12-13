@@ -1372,5 +1372,17 @@
     "episode_id": "household-chores-with-the-best-roi-for-your-brai-2026-02-27",
     "platform": "substack",
     "buffer_post_id": "6b1dc3d5466ad54a07916669"
+  },
+  {
+    "when": "2026-12-13T17:00",
+    "episode_id": "the-starting-class-trap-2026-07-04",
+    "platform": "substack",
+    "buffer_post_id": "6b1e9b032efac0defc1b857f"
+  },
+  {
+    "when": "2026-12-13T20:00",
+    "episode_id": "parents-need-to-have-these-conversations-2026-10-16",
+    "platform": "youtube",
+    "buffer_post_id": "6b1e9b0357640054287cf7d8"
   }
 ]
