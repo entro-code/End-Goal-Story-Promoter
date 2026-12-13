@@ -1,3 +1,22 @@
 {
-  "posts": []
+  "posts": [
+    {
+      "when": "2026-12-13T17:00",
+      "episode_id": "the-starting-class-trap-2026-07-04",
+      "platform": "substack",
+      "title": "The Starting Class Trap",
+      "link": "https://theendgoal.substack.com/p/the-starting-class-trap",
+      "due_at_utc": "2026-12-13T22:00:00.000Z",
+      "image": "stories/20261213-1700-substack-the-starting-class-trap-2026-0.png"
+    },
+    {
+      "when": "2026-12-13T20:00",
+      "episode_id": "parents-need-to-have-these-conversations-2026-10-16",
+      "platform": "youtube",
+      "title": "Parents Need to Have These Conversations",
+      "link": "https://www.youtube.com/watch?v=X1oA1wIiqWA",
+      "due_at_utc": "2026-12-14T01:00:00.000Z",
+      "image": "stories/20261213-2000-youtube-parents-need-to-have-these-con.png"
+    }
+  ]
 }
