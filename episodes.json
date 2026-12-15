@@ -2,6 +2,16 @@
   "_comment": "Episode records. A platform is only promoted if its link is filled in. thumbnail is a local image path; when null, the YouTube thumbnail is fetched from youtube_id at post time.",
   "episodes": [
     {
+      "id": "30-pieces-of-life-advice-from-30-people-2026-12-14",
+      "title": "30 Pieces of Life Advice from 30 People",
+      "date": "2026-12-14",
+      "youtube_url": "https://www.youtube.com/watch?v=X2vyJwmpiG8",
+      "youtube_id": "X2vyJwmpiG8",
+      "spotify_url": "https://open.spotify.com/episode/1VvLtPcDoViGcF4vQ9ElDB",
+      "substack_url": null,
+      "thumbnail": null
+    },
+    {
       "id": "my-friends-wrote-a-book-together-how-co-writing-2026-12-05",
       "title": "My Friends Wrote a Book Together (How Co-Writing Actually Works)",
       "date": "2026-12-05",
