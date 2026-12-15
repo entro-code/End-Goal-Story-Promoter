@@ -1390,5 +1390,17 @@
     "episode_id": "should-we-start-a-podcast-canvas-2025-03-17",
     "platform": "spotify",
     "buffer_post_id": "6b1f9eed4e5641fbcc105da3"
+  },
+  {
+    "when": "2026-12-15T08:00",
+    "episode_id": "30-pieces-of-life-advice-from-30-people-2026-12-14",
+    "platform": "youtube",
+    "buffer_post_id": "6b210fb580961968e60688c3"
+  },
+  {
+    "when": "2026-12-15T17:00",
+    "episode_id": "why-the-best-conversations-have-no-plan-town-hal-2026-09-07",
+    "platform": "youtube",
+    "buffer_post_id": "6b210fb81b3609f77ca0f2d7"
   }
 ]
