@@ -1,3 +1,13 @@
 {
-  "posts": []
+  "posts": [
+    {
+      "when": "2026-12-16T20:00",
+      "episode_id": "life-is-too-short-to-stay-stuck-blayne-2026-07-06",
+      "platform": "youtube",
+      "title": "Life Is Too Short to Stay Stuck | Blayne",
+      "link": "https://www.youtube.com/watch?v=fGyWBf8-YFo",
+      "due_at_utc": "2026-12-17T01:00:00.000Z",
+      "image": "stories/20261216-2000-youtube-life-is-too-short-to-stay-stuc.png"
+    }
+  ]
 }
