@@ -1402,5 +1402,17 @@
     "episode_id": "why-the-best-conversations-have-no-plan-town-hal-2026-09-07",
     "platform": "youtube",
     "buffer_post_id": "6b210fb81b3609f77ca0f2d7"
+  },
+  {
+    "when": "2026-12-16T08:00",
+    "episode_id": "30-pieces-of-life-advice-from-30-people-2026-12-14",
+    "platform": "spotify",
+    "buffer_post_id": "6b2227631052e0dcc41d8917"
+  },
+  {
+    "when": "2026-12-16T12:00",
+    "episode_id": "promo-200-booktok-book-recs",
+    "platform": "substack",
+    "buffer_post_id": "6b2227647015302f331f7ac9"
   }
 ]
