@@ -1414,5 +1414,11 @@
     "episode_id": "promo-200-booktok-book-recs",
     "platform": "substack",
     "buffer_post_id": "6b2227647015302f331f7ac9"
+  },
+  {
+    "when": "2026-12-16T20:00",
+    "episode_id": "life-is-too-short-to-stay-stuck-blayne-2026-07-06",
+    "platform": "youtube",
+    "buffer_post_id": "6b22c500f082642e832e510b"
   }
 ]
