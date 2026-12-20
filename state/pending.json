@@ -1,13 +1,3 @@
 {
-  "posts": [
-    {
-      "when": "2026-12-20T08:00",
-      "episode_id": "30-pieces-of-life-advice-from-30-people-2026-12-14",
-      "platform": "spotify",
-      "title": "30 Pieces of Life Advice from 30 People",
-      "link": "https://open.spotify.com/episode/1VvLtPcDoViGcF4vQ9ElDB",
-      "due_at_utc": "2026-12-20T13:00:00.000Z",
-      "image": "stories/20261220-0800-spotify-30-pieces-of-life-advice-from-.png"
-    }
-  ]
+  "posts": []
 }
