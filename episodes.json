@@ -2,6 +2,16 @@
   "_comment": "Episode records. A platform is only promoted if its link is filled in. thumbnail is a local image path; when null, the YouTube thumbnail is fetched from youtube_id at post time.",
   "episodes": [
     {
+      "id": "the-pain-of-doing-nothing-hurts-more-than-failin-2026-12-20",
+      "title": "The Pain of Doing Nothing Hurts More Than Failing",
+      "date": "2026-12-20",
+      "youtube_url": "https://www.youtube.com/watch?v=4V50Ry_38JU",
+      "youtube_id": "4V50Ry_38JU",
+      "spotify_url": null,
+      "substack_url": null,
+      "thumbnail": null
+    },
+    {
       "id": "30-pieces-of-life-advice-from-30-people-2026-12-14",
       "title": "30 Pieces of Life Advice from 30 People",
       "date": "2026-12-14",
