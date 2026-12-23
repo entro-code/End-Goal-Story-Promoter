@@ -1510,5 +1510,11 @@
     "episode_id": "promo-200-booktok-book-recs",
     "platform": "substack",
     "buffer_post_id": "6b2b61c2a7f3c17585c0c9ed"
+  },
+  {
+    "when": "2026-12-23T20:00",
+    "episode_id": "how-booktok-changed-the-way-we-talk-about-books-2025-10-06",
+    "platform": "youtube",
+    "buffer_post_id": "6b2bcec8056b6a3cbeac86f6"
   }
 ]
