@@ -1498,5 +1498,17 @@
     "episode_id": "why-is-it-impossible-to-make-money-dancing-kam-2026-08-24",
     "platform": "youtube",
     "buffer_post_id": "6b2a80da4cd842fc46affd70"
+  },
+  {
+    "when": "2026-12-23T08:00",
+    "episode_id": "the-pain-of-doing-nothing-hurts-more-than-failin-2026-12-20",
+    "platform": "spotify",
+    "buffer_post_id": "6b2b61c2c966e5f43c0ff760"
+  },
+  {
+    "when": "2026-12-23T12:00",
+    "episode_id": "promo-200-booktok-book-recs",
+    "platform": "substack",
+    "buffer_post_id": "6b2b61c2a7f3c17585c0c9ed"
   }
 ]
