@@ -49,6 +49,25 @@
     "youtube": "https://www.youtube.com/watch?v=4V50Ry_38JU",
     "spotify": "https://open.spotify.com/episode/42YrqGSOrMaKF1lQQWlWj1"
    }
+  },
+  {
+   "at": "2026-12-24T22:00:00Z",
+   "platform": "spotify",
+   "title": "Inside the Mind of a Fantasy Author | Michael R. Miller",
+   "thumb": "https://i.ytimg.com/vi/B30b5MZHbJs/hqdefault.jpg",
+   "links": {
+    "youtube": "https://www.youtube.com/watch?v=B30b5MZHbJs",
+    "spotify": "https://open.spotify.com/episode/1a3n871rjifsR9zWZaUrqw"
+   }
+  },
+  {
+   "at": "2026-12-25T01:00:00Z",
+   "platform": "substack",
+   "title": "5 Life Lessons from The Alchemist",
+   "thumb": null,
+   "links": {
+    "substack": "https://theendgoal.substack.com/p/5-life-lessons-from-the-alchemist"
+   }
   }
  ],
  "freebies": [

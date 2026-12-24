@@ -1522,5 +1522,17 @@
     "episode_id": "the-pain-of-doing-nothing-hurts-more-than-failin-2026-12-20",
     "platform": "youtube",
     "buffer_post_id": "6b2cb431fbf01ead73f290ad"
+  },
+  {
+    "when": "2026-12-24T17:00",
+    "episode_id": "inside-the-mind-of-a-fantasy-author-michael-r-mi-2026-05-18",
+    "platform": "spotify",
+    "buffer_post_id": "6b2d21a03c91e9ee39a7892b"
+  },
+  {
+    "when": "2026-12-24T20:00",
+    "episode_id": "5-life-lessons-from-the-alchemist-2026-06-28",
+    "platform": "substack",
+    "buffer_post_id": "6b2d21a1cf4001168b7e5674"
   }
 ]
