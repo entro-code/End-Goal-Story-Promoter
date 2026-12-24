@@ -12,16 +12,6 @@
  },
  "stories": [
   {
-   "at": "2026-12-23T13:00:00Z",
-   "platform": "spotify",
-   "title": "The Pain of Doing Nothing Hurts More Than Failing",
-   "thumb": "https://i.ytimg.com/vi/4V50Ry_38JU/hqdefault.jpg",
-   "links": {
-    "youtube": "https://www.youtube.com/watch?v=4V50Ry_38JU",
-    "spotify": "https://open.spotify.com/episode/42YrqGSOrMaKF1lQQWlWj1"
-   }
-  },
-  {
    "at": "2026-12-23T17:00:00Z",
    "platform": "substack",
    "title": "200 Booktok Book Recs",
