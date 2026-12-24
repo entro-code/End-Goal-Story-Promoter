@@ -1,3 +1,22 @@
 {
-  "posts": []
+  "posts": [
+    {
+      "when": "2026-12-24T17:00",
+      "episode_id": "inside-the-mind-of-a-fantasy-author-michael-r-mi-2026-05-18",
+      "platform": "spotify",
+      "title": "Inside the Mind of a Fantasy Author | Michael R. Miller",
+      "link": "https://open.spotify.com/episode/1a3n871rjifsR9zWZaUrqw",
+      "due_at_utc": "2026-12-24T22:00:00.000Z",
+      "image": "stories/20261224-1700-spotify-inside-the-mind-of-a-fantasy-a.png"
+    },
+    {
+      "when": "2026-12-24T20:00",
+      "episode_id": "5-life-lessons-from-the-alchemist-2026-06-28",
+      "platform": "substack",
+      "title": "5 Life Lessons from The Alchemist",
+      "link": "https://theendgoal.substack.com/p/5-life-lessons-from-the-alchemist",
+      "due_at_utc": "2026-12-25T01:00:00.000Z",
+      "image": "stories/20261224-2000-substack-5-life-lessons-from-the-alchem.png"
+    }
+  ]
 }
