@@ -1600,5 +1600,17 @@
     "episode_id": "i-quit-my-own-business-this-year-here-s-my-2027-2026-12-28",
     "platform": "youtube",
     "buffer_post_id": "6b33115058dd65f8ebfba5ec"
+  },
+  {
+    "when": "2026-12-29T17:00",
+    "episode_id": "the-problem-with-self-improvement-culture-john-b-2026-10-23",
+    "platform": "youtube",
+    "buffer_post_id": "6b33c9dc8c7ad6599fcb8f9f"
+  },
+  {
+    "when": "2026-12-29T20:00",
+    "episode_id": "why-representation-in-books-matter-2026-02-13",
+    "platform": "substack",
+    "buffer_post_id": "6b33c9ddee76f8b08efd5e40"
   }
 ]

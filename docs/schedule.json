@@ -40,6 +40,24 @@
     "youtube": "https://www.youtube.com/watch?v=-YpEpjJMu1g",
     "spotify": "https://open.spotify.com/episode/60hPLswn5OGs4Wc6E1cuXB"
    }
+  },
+  {
+   "at": "2026-12-29T22:00:00Z",
+   "platform": "youtube",
+   "title": "The Problem With Self-Improvement Culture | John Bierce",
+   "thumb": "https://i.ytimg.com/vi/HbqOSr-Lrko/hqdefault.jpg",
+   "links": {
+    "youtube": "https://www.youtube.com/watch?v=HbqOSr-Lrko"
+   }
+  },
+  {
+   "at": "2026-12-30T01:00:00Z",
+   "platform": "substack",
+   "title": "Why representation in books matter",
+   "thumb": null,
+   "links": {
+    "substack": "https://theendgoal.substack.com/p/why-representation-in-books-matter"
+   }
   }
  ],
  "freebies": [
