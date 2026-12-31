@@ -1,3 +1,22 @@
 {
-  "posts": []
+  "posts": [
+    {
+      "when": "2026-12-31T17:00",
+      "episode_id": "i-pulled-back-on-my-business-and-here-s-why-2026-08-23",
+      "platform": "substack",
+      "title": "I pulled back on my business and here’s why",
+      "link": "https://theendgoal.substack.com/p/i-pulled-back-on-my-business-and",
+      "due_at_utc": "2026-12-31T22:00:00.000Z",
+      "image": "stories/20261231-1700-substack-i-pulled-back-on-my-business-a.png"
+    },
+    {
+      "when": "2026-12-31T20:00",
+      "episode_id": "the-other-side-of-overworking-2026-03-07",
+      "platform": "substack",
+      "title": "The Other Side of Overworking",
+      "link": "https://theendgoal.substack.com/p/the-other-side-of-overworking",
+      "due_at_utc": "2027-01-01T01:00:00.000Z",
+      "image": "stories/20261231-2000-substack-the-other-side-of-overworking-.png"
+    }
+  ]
 }
